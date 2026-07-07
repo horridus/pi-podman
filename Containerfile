@@ -22,6 +22,8 @@ RUN curl -LsSf https://astral.sh/uv/install.sh | sh
 # Installa pi coding agent globalmente
 RUN npm install -g @earendil-works/pi-coding-agent
 
+ENV PATH="/root/.local/bin:${PATH}"
+
 WORKDIR /workspace
 
 COPY entrypoint.sh /entrypoint.sh
