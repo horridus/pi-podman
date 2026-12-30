@@ -14,6 +14,7 @@ RUN apt-get update && apt-get install -y \
     tesseract-ocr-eng \
     tesseract-ocr-ita \
     python3-dotenv \
+    mpv \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Astral CLI
